@@ -23,7 +23,7 @@ JUST A 16 YEAR OLD STUDENT WITH THE DESIRE TO MAKE SOMETHING CREATIVE
 
 ### ⚡ About Me
 - 💞 I love: **Web Development**, **Birds** 🦜, **arduino** 💡 & **Maths** 📐
-- 📚 Im at senior 2
+- 📚 Im at secondary stage
 
 
 ## Activity🐝  
